@@ -1,5 +1,5 @@
 import asyncio
-from collections.abc import AsyncIterator
+from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
 
 from dcc_backend_common.fastapi_health_probes import health_probe_router
@@ -36,7 +36,7 @@ _ROUTER_MODULES = (
 
 
 @asynccontextmanager
-async def _lifespan(app: FastAPI) -> AsyncIterator[None]:
+async def _lifespan(app: FastAPI) -> AsyncGenerator[None]:
     """Load the language model before serving; release HTTP clients on shutdown."""
     # Loading the fastText model blocks for a moment; do it once, off the event loop,
     # instead of inside the first request that detects a language.
