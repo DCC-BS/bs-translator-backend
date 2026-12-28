@@ -57,7 +57,7 @@ LLM_API_PORT=8001
 LLM_URL=http://localhost:${LLM_API_PORT}/v1
 LLM_API_KEY='none'
 LLM_REASONING=false
-LLM_MODEL='Qwen/Qwen3-32B-AWQ'
+LLM_MODEL='Gemma/Gemma-4-31B'
 
 # Client Configuration
 CLIENT_PORT=3000
