@@ -8,7 +8,6 @@ services:
     environment:
       - HF_TOKEN=${HF_TOKEN:-}
       - LD_LIBRARY_PATH=/lib/x86_64-linux-gnu
-    runtime: nvidia
     deploy:
       resources:
         reservations:
@@ -73,7 +72,6 @@ services:
   docling-serve-translator:
     image: ghcr.io/dcc-bs/dcc-docling-serve-cu130:latest
     container_name: docling-serve-translator
-    runtime: nvidia
     deploy:
       resources:
         reservations:
@@ -119,7 +117,6 @@ services:
     environment:
       - HF_TOKEN=${HF_TOKEN:-}
       - LD_LIBRARY_PATH=/lib/x86_64-linux-gnu
-    runtime: nvidia
     deploy:
       resources:
         reservations:
